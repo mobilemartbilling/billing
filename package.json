@@ -4,9 +4,9 @@
     "private": true,
     "scripts": {
         "dev": "next dev",
-        "build": "next build",
+        "build": "next dev",
         "postinstall": "node node_modules/puppeteer/install.js",
-        "start": "next start",
+        "start": "next dev",
         "lint": "next lint",
         "analyze": "cross-env ANALYZE=true next build"
     },
